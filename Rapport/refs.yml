@@ -1,0 +1,42 @@
+szegedy2014:
+  type: article
+  title: "Intriguing Properties of Neural Networks"
+  author: ["Szegedy, Christian", "Zaremba, Wojciech", "Sutskever, Ilya", "Bruna, Joan", "Erhan, Dumitru", "Goodfellow, Ian", "Fergus, Rob"]
+  date: 2014
+  parent: {type: proceedings, title: "International Conference on Learning Representations (ICLR)"}
+goodfellow2015:
+  type: article
+  title: "Explaining and Harnessing Adversarial Examples"
+  author: ["Goodfellow, Ian J.", "Shlens, Jonathon", "Szegedy, Christian"]
+  date: 2015
+  parent: {type: proceedings, title: "International Conference on Learning Representations (ICLR)"}
+madry2018:
+  type: article
+  title: "Towards Deep Learning Models Resistant to Adversarial Attacks"
+  author: ["Madry, Aleksander", "Makelov, Aleksandar", "Schmidt, Ludwig", "Tsipras, Dimitris", "Vladu, Adrian"]
+  date: 2018
+  parent: {type: proceedings, title: "International Conference on Learning Representations (ICLR)"}
+athalye2018:
+  type: article
+  title: "Obfuscated Gradients Give a False Sense of Security: Circumventing Defenses to Adversarial Examples"
+  author: ["Athalye, Anish", "Carlini, Nicholas", "Wagner, David"]
+  date: 2018
+  parent: {type: proceedings, title: "International Conference on Machine Learning (ICML)"}
+croce2020:
+  type: article
+  title: "Reliable Evaluation of Adversarial Robustness with an Ensemble of Diverse Parameter-free Attacks"
+  author: ["Croce, Francesco", "Hein, Matthias"]
+  date: 2020
+  parent: {type: proceedings, title: "International Conference on Machine Learning (ICML)"}
+tsipras2019:
+  type: article
+  title: "Robustness May Be at Odds with Accuracy"
+  author: ["Tsipras, Dimitris", "Santurkar, Shibani", "Engstrom, Logan", "Turner, Alexander", "Madry, Aleksander"]
+  date: 2019
+  parent: {type: proceedings, title: "International Conference on Learning Representations (ICLR)"}
+helber2019:
+  type: article
+  title: "EuroSAT: A Novel Dataset and Deep Learning Benchmark for Land Use and Land Cover Classification"
+  author: ["Helber, Patrick", "Bischke, Benjamin", "Dengel, Andreas", "Borth, Damian"]
+  date: 2019
+  parent: {type: periodical, title: "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing"}

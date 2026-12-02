@@ -1,0 +1,16 @@
+# Données, points de contrôle et sorties générées par le notebook
+__data/
+data/
+outputs/
+outputs_smoke/
+*.pt
+*.npz
+
+# Rapport compilé
+Rapport/*.pdf
+
+# Environnement
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.code-workspace
