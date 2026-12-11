@@ -16,7 +16,7 @@ cd Code
 jupyter notebook Projet_Robustesse_EuroSAT.ipynb
 ```
 
-Un GPU est conseillé. EuroSAT est téléchargé dans `Code/data/` au premier lancement. Les points de contrôle et les résultats sont enregistrés dans `Code/outputs/` et ne sont pas recalculés s'ils existent déjà. Les figures sont écrites dans `Rapport/figures/`.
+EuroSAT est téléchargé dans `Code/data/` au premier lancement. Le dossier `Code/outputs/` fournit les résultats des 36 modèles et les 3 modèles utilisés pour le contrôle de force. Le notebook s'exécute donc sans réentraîner les modèles. Pour tout recalculer, il suffit de supprimer `Code/outputs/`. Les figures sont écrites dans `Rapport/figures/`.
 
 ## Compiler le rapport
 
@@ -24,5 +24,3 @@ Un GPU est conseillé. EuroSAT est téléchargé dans `Code/data/` au premier la
 cd Rapport
 typst compile Rapport.typ
 ```
-
-Les valeurs notées XX dans le rapport sont à remplir à partir des sorties du notebook.

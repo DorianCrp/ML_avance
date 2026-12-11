@@ -1,10 +1,14 @@
 # Données, points de contrôle et sorties générées par le notebook
 __data/
 data/
-outputs/
 outputs_smoke/
-*.pt
 *.npz
+
+# Seuls les résultats et les 3 modèles du contrôle de force sont fournis
+Code/outputs/checkpoints/*
+!Code/outputs/checkpoints/base_seed0.pt
+!Code/outputs/checkpoints/resnet_seed0.pt
+!Code/outputs/checkpoints/adv4_seed0.pt
 
 # Rapport compilé
 Rapport/*.pdf
