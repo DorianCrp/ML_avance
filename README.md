@@ -5,15 +5,15 @@ Une meilleure précision implique-t-elle une meilleure robustesse adversariale ?
 ## Contenu
 
 - `Sujet/` contient le sujet du projet.
-- `Code/Projet_Robustesse_EuroSAT.ipynb` est le notebook des expériences.
-- `Rapport/Rapport.typ` est le rapport, compilé avec Typst.
+- `Code/CREPIN_QUENTEL_BRAULT.ipynb` est le notebook des expériences.
+- `Rapport/CREPIN_QUENTEL_BRAULT.typ` est le rapport, compilé avec Typst.
 
 ## Exécuter le notebook
 
 ```
 pip install -r requirements.txt
 cd Code
-jupyter notebook Projet_Robustesse_EuroSAT.ipynb
+jupyter notebook CREPIN_QUENTEL_BRAULT.ipynb
 ```
 
 EuroSAT est téléchargé dans `Code/data/` au premier lancement. Le dossier `Code/outputs/` fournit les résultats des 36 modèles et les 3 modèles utilisés pour le contrôle de force. Le notebook s'exécute donc sans réentraîner les modèles. Pour tout recalculer, il suffit de supprimer `Code/outputs/`. Les figures sont écrites dans `Rapport/figures/`.
@@ -22,5 +22,5 @@ EuroSAT est téléchargé dans `Code/data/` au premier lancement. Le dossier `Co
 
 ```
 cd Rapport
-typst compile Rapport.typ
+typst compile CREPIN_QUENTEL_BRAULT.typ
 ```
